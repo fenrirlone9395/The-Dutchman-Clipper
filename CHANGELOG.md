@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 Preview 3
+
+- Short-Term／Integrated LUFSのCSVログを追加。100 msごとに時刻と測定区間を記録。
+- True Peak有効時にCeilingを下げた際、先読み中の音にも新しい上限を適用。
+- ホストリセット時に処理履歴を消去し、再開後の残留音を修正。
+- macOS Universal版とWindows x64 VST3試用版を配布。Windows実機は未検証。
+
 ## 1.0.1
 
 - VST3／AU／StandaloneをUniversal（arm64＋x86_64）へ統合。

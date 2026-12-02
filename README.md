@@ -8,7 +8,10 @@
 
 ## ダウンロード
 
-[Releases](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases)から配布ZIPを取得してください。macOS 14以降、Apple SiliconとIntel Macに対応するUniversal版（arm64＋x86_64）のVST3／AU／Standaloneを同梱しています。Windowsは対象外です。CPU別の選択や二重インストールは不要です。
+**v1.1.0 Preview 3**ではLUFSのCSVログを利用できます。macOS Universal版（VST3／AU／Standalone）とWindows x64 VST3版を配布しています。Windows版はCIで検証済みで、実機DAWでの動作は未確認です。[Preview 3のダウンロード](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.1.0-preview3)
+
+
+[Releases](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases)から配布ZIPを取得してください。macOS 14以降、Apple SiliconとIntel Macに対応するUniversal版（arm64＋x86_64）のVST3／AU／Standaloneを同梱しています。Windows版は上記のPreviewで配布しています。CPU別の選択や二重インストールは不要です。
 
 ## インストール
 
