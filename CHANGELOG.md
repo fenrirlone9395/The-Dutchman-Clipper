@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 Preview 4
+
+- 製品名の下にビルドのバージョン（`v1.1.0`）を表示。
+- LUFS CSVログの開始処理中にも停止要求を反映。書き込みやフラッシュの失敗時は後続行の書き込みを中止。
+- True Peak測定でNaNと正負の無限大をゼロとして扱い、測定値への影響を防止。
+- Preview 3のCeiling変更時とホストリセット時の修正を継承。
+
 ## 1.1.0 Preview 3
 
 - Short-Term／Integrated LUFSのCSVログを追加。100 msごとに時刻と測定区間を記録。

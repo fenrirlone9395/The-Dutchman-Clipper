@@ -14,7 +14,7 @@ True Peak Limiting、Adaptive Knee、Active Transient Shaperにより、素材�
 
 ミキシング、マスタリング、ライブ配信など、幅広い用途を想定して設計されています。
 
-![The Dutchman Clipper](Screenshots/signal.png)
+![The Dutchman Clipper v1.1.0。LUFS CSVログの記録中](Screenshots/signal.png)
 
 ---
 
@@ -26,16 +26,16 @@ True Peak Limiting、Adaptive Knee、Active Transient Shaperにより、素材�
 
 **[安定版のダウンロード](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.0.1)**
 
-### Preview Release — v1.1.0 Preview 3
+### Preview Release — v1.1.0 Preview 4
 
-- macOS Universal — VST3 / AU / Standalone
-- Windows x64 — VST3
-- LUFS CSV Logging
+| 環境 | 形式 | ZIP |
+| --- | --- | --- |
+| macOS 14以降（Apple Silicon / Intel） | VST3 / AU / Standalone | [macOS Universal版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview4/TheDutchmanClipper-v1.1.0-preview4-macOS-universal.zip) |
+| Windows x64 | VST3 | [Windows x64版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview4/TheDutchmanClipper-v1.1.0-preview4-Windows-x64.zip) |
 
-**[Preview 3のダウンロード](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.1.0-preview3)**
+製品名の下にバージョンを表示します。LUFSのCSVログは開始処理中の停止と書き込みエラー時の処理を修正し、True Peak測定ではNaNや無限大を除外します。
 
-Preview 3ではLUFSのCSVログを利用できます。<br>
-Windows版はCIで検証済みですが、実機DAWでの動作は未確認です。
+[Preview 4のリリースノートとSHA-256](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.1.0-preview4)
 
 [すべてのリリース](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases)
 
@@ -81,8 +81,7 @@ Float32 / Float64処理に対応。<br>
 
 ### LUFS Logging — Preview
 
-v1.1.0 Preview 3では、LUFS測定値のCSVログ出力に対応。<br>
-ライブ配信などにおけるラウドネスの記録・分析に利用できます。
+Preview版ではShort-Term / Integrated LUFS、時刻、測定区間を100 msごとにCSVへ記録できます。START LOGで保存先を選び、STOP LOGで停止します。SAVING...が消えると書き込み完了です。エディターを閉じても記録は続きます。
 
 ---
 
@@ -248,8 +247,7 @@ LUFS測定値についても独立計器との比較を実施しています。
 
 ### Windows x64 — Preview
 
-CI環境で検証済みです。<br>
-Windows実機のDAWでの動作は未確認です。
+Preview 4はCIで回帰試験3件とpluginval Level 5（GUI試験を除く）に合格しました。Windows実機でのDAW、画面操作、音声デバイスは未検証です。
 
 ### 未検証・検証範囲外の項目
 
