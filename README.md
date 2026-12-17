@@ -26,16 +26,16 @@ True Peak Limiting、Adaptive Knee、Active Transient Shaperにより、素材�
 
 **[安定版のダウンロード](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.0.1)**
 
-### Preview Release — v1.1.0 Preview 4
+### Preview Release — v1.1.0 Preview 5
 
 | 環境 | 形式 | ZIP |
 | --- | --- | --- |
-| macOS 14以降（Apple Silicon / Intel） | VST3 / AU / Standalone | [macOS Universal版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview4/TheDutchmanClipper-v1.1.0-preview4-macOS-universal.zip) |
-| Windows x64 | VST3 | [Windows x64版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview4/TheDutchmanClipper-v1.1.0-preview4-Windows-x64.zip) |
+| macOS 14以降（Apple Silicon / Intel） | VST3 / AU / Standalone | [macOS Universal版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview5/TheDutchmanClipper-v1.1.0-preview5-macOS-universal.zip) |
+| Windows x64 | VST3 | [Windows x64版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview5/TheDutchmanClipper-v1.1.0-preview5-Windows-x64.zip) |
 
-製品名の下にバージョンを表示します。LUFSのCSVログは開始処理中の停止と書き込みエラー時の処理を修正し、True Peak測定ではNaNや無限大を除外します。
+処理設定を `.clipper` ファイルとして保存・読込できます。PRESETメニューにファクトリープリセットと既定フォルダー内のユーザープリセットが並びます。
 
-[Preview 4のリリースノートとSHA-256](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.1.0-preview4)
+[Preview 5のリリースノートとSHA-256](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.1.0-preview5)
 
 [すべてのリリース](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases)
 
@@ -155,12 +155,14 @@ RESET LUFSボタンでLUFS測定を初期化できます。
 
 ### Presets
 
-PRESETボタンで以下のプリセットを切り替えます。
+PRESETメニューから以下のファクトリープリセットを選べます。
 
 - INITIAL
 - MASTER CLEAN
 - TRANSIENT
 - STREAM SAFE
+
+Preview 5では、SAVEで現在の8つの処理パラメータを `.clipper` に保存し、LOADでファイルを読み込めます。選択後に値を変えると名前に `*` が付きます。ホストがプロジェクトを保存すると、プリセット名と変更状態も復元されます。
 
 ### Standalone
 
@@ -245,9 +247,13 @@ LUFS測定値についても独立計器との比較を実施しています。
 
 5分相当の連続処理はオフライン試験です。
 
+### REAPERでのプリセット状態復元
+
+macOS／Apple SiliconのREAPER 7.86でPreview 5のVST3を読み込み、別プロセスでプロジェクトを開き直した後にプリセット名、変更前のパラメータ、編集値が復元されることを確認しました。ファイル保存・読込は回帰試験で検証しました。REAPER内のファイルダイアログ操作は未検証です。
+
 ### Windows x64 — Preview
 
-Preview 4はCIで回帰試験3件とpluginval Level 5（GUI試験を除く）に合格しました。Windows実機でのDAW、画面操作、音声デバイスは未検証です。
+Preview 5はCIで回帰試験3件とpluginval Level 5（GUI試験を除く）に合格しました。Windows実機でのDAW、画面操作、音声デバイスは未検証です。
 
 ### 未検証・検証範囲外の項目
 
