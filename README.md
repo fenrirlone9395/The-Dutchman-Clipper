@@ -20,22 +20,16 @@ True Peak Limiting、Adaptive Knee、Active Transient Shaperにより、素材�
 
 ## Download
 
-### Stable Release — v1.0.1
-
-- macOS Universal — VST3 / AU / Standalone
-
-**[安定版のダウンロード](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.0.1)**
-
-### Preview Release — v1.1.0 Preview 5
+### Stable Release — v1.1.0
 
 | 環境 | 形式 | ZIP |
 | --- | --- | --- |
-| macOS 14以降（Apple Silicon / Intel） | VST3 / AU / Standalone | [macOS Universal版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview5/TheDutchmanClipper-v1.1.0-preview5-macOS-universal.zip) |
-| Windows x64 | VST3 | [Windows x64版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0-preview5/TheDutchmanClipper-v1.1.0-preview5-Windows-x64.zip) |
+| macOS 14以降（Apple Silicon / Intel） | VST3 / AU / Standalone | [macOS Universal版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0/TheDutchmanClipper-v1.1.0-macOS-universal.zip) |
+| Windows x64 | VST3 | [Windows x64版](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/download/v1.1.0/TheDutchmanClipper-v1.1.0-Windows-x64.zip) |
 
 処理設定を `.clipper` ファイルとして保存・読込できます。PRESETメニューにファクトリープリセットと既定フォルダー内のユーザープリセットが並びます。
 
-[Preview 5のリリースノートとSHA-256](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.1.0-preview5)
+[v1.1.0のリリースノートとSHA-256](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases/tag/v1.1.0)
 
 [すべてのリリース](https://github.com/fenrirlone9395/The-Dutchman-Clipper/releases)
 
@@ -79,9 +73,9 @@ Float32 / Float64処理に対応。<br>
 
 処理量だけでなく、Adaptive KneeとActive Transient Shaperの介入量も視覚的に確認できます。
 
-### LUFS Logging — Preview
+### LUFS Logging
 
-Preview版ではShort-Term / Integrated LUFS、時刻、測定区間を100 msごとにCSVへ記録できます。START LOGで保存先を選び、STOP LOGで停止します。SAVING...が消えると書き込み完了です。エディターを閉じても記録は続きます。
+v1.1.0ではShort-Term / Integrated LUFS、時刻、測定区間を100 msごとにCSVへ記録できます。START LOGで保存先を選び、STOP LOGで停止します。SAVING...が消えると書き込み完了です。エディターを閉じても記録は続きます。
 
 ---
 
@@ -95,7 +89,7 @@ Preview版ではShort-Term / Integrated LUFS、時刻、測定区間を100 msご
 | macOS 14以降（Apple Silicon / Intel） | AU | `~/Library/Audio/Plug-Ins/Components/` |
 | macOS 14以降（Apple Silicon / Intel） | VST3 | `~/Library/Audio/Plug-Ins/VST3/` |
 | macOS 14以降（Apple Silicon / Intel） | Standalone | `Applications`フォルダなど任意の場所 |
-| Windows x64（Preview） | VST3 | `C:\Program Files\Common Files\VST3\` |
+| Windows x64 | VST3 | `C:\Program Files\Common Files\VST3\` |
 
 macOS版はApple Silicon（arm64）とIntel（x86_64）に対応したUniversalバイナリです。<br>
 CPU別の選択や二重インストールは不要です。
@@ -162,7 +156,7 @@ PRESETメニューから以下のファクトリープリセットを選べま�
 - TRANSIENT
 - STREAM SAFE
 
-Preview 5では、SAVEで現在の8つの処理パラメータを `.clipper` に保存し、LOADでファイルを読み込めます。選択後に値を変えると名前に `*` が付きます。ホストがプロジェクトを保存すると、プリセット名と変更状態も復元されます。
+v1.1.0では、SAVEで現在の8つの処理パラメータを `.clipper` に保存し、LOADでファイルを読み込めます。選択後に値を変えると名前に `*` が付きます。ホストがプロジェクトを保存すると、プリセット名と変更状態も復元されます。
 
 ### Standalone
 
@@ -185,7 +179,7 @@ Optionsで入出力デバイスを設定します。<br>
 | ホスト報告遅延（48 kHz） | 721 samples（約15.02 ms） |
 | Loudness Metering | Short-Term / Integrated LUFS |
 | Dithering | 非搭載 |
-| プラグイン形式 | AU / VST3（macOS）、VST3（Windows Preview） |
+| プラグイン形式 | AU / VST3（macOS）、VST3（Windows） |
 | Standalone | macOS Universal |
 
 ディザは内蔵していません。<br>
@@ -249,11 +243,11 @@ LUFS測定値についても独立計器との比較を実施しています。
 
 ### REAPERでのプリセット状態復元
 
-macOS／Apple SiliconのREAPER 7.86でPreview 5のVST3を読み込み、別プロセスでプロジェクトを開き直した後にプリセット名、変更前のパラメータ、編集値が復元されることを確認しました。ファイル保存・読込は回帰試験で検証しました。REAPER内のファイルダイアログ操作は未検証です。
+macOS／Apple SiliconのREAPER 7.86でv1.1.0と同じビルドのVST3を読み込み、別プロセスでプロジェクトを開き直した後にプリセット名、変更前のパラメータ、編集値が復元されることを確認しました。ファイル保存・読込は回帰試験で検証しました。REAPER内のファイルダイアログ操作は未検証です。
 
-### Windows x64 — Preview
+### Windows x64
 
-Preview 5はCIで回帰試験3件とpluginval Level 5（GUI試験を除く）に合格しました。Windows実機でのDAW、画面操作、音声デバイスは未検証です。
+v1.1.0のWindows版はCIで回帰試験3件とpluginval Level 5（GUI試験を除く）に合格しました。Windows実機でのDAW、画面操作、音声デバイスは未検証です。
 
 ### 未検証・検証範囲外の項目
 

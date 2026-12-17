@@ -1,6 +1,9 @@
 # Changelog
 
-## 1.1.0 Preview 5
+## 1.1.0
+
+- Preview 5の検証済みビルドを正式版として公開。macOS Universal版とWindows x64 VST3版を配布。
+- Short-Term／Integrated LUFSのCSVログを追加。True Peak保護とホストリセット時の処理を改善。
 
 - SAVE／LOADで8つの処理パラメータをユーザープリセットとして保存・読込。
 - PRESETメニューからファクトリーとユーザーのプリセットを選択。
